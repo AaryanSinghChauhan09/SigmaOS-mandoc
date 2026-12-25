@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust — 10 source file(s), ~1931 LOC + 1 shell script(s), ~76 LOC
 - **Language:** rust · **Maturity:** Beta
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** chore: onboard scaffold to fleet standard (2026-12-25)
-- **Working tree:** 16 uncommitted change(s)
+- **Last commit:** chore: sync Cargo.toml description with manifest (2026-12-25)
+- **Working tree:** clean
 
 ## Connection status
 
