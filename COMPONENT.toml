@@ -1,0 +1,17 @@
+[component]
+name = "SigmaOS-mandoc"
+tier = 2
+stability = "scaffold"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "roff/man-page formatter — mandoc-style parser rendering man pages to UTF-8 text and HTML"
+upstream = []
+
+[contract]
+provides = ["sigmaos-mandoc"]
+depends_on = ["SigmaOS-system"]
+
+[maturity]
+status = "Scaffold"
+test_evidence = "Compiles and passes AAA unit tests"
+next_milestone = "Hardware and runtime integration"
