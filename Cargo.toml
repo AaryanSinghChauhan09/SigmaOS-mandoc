@@ -1,5 +1,5 @@
 [package]
-name = "sigmaos_mandoc"
+name = "sigmaos-mandoc"
 version = "0.1.0"
 edition = "2021"
 rust-version = "1.75"
@@ -18,7 +18,9 @@ crate-type = ["rlib"]
 
 [dependencies]
 thiserror = "1.0"
+flate2 = "1.0"
 log = "0.4"
+clap = { version = "4.5.61", features = ["derive"] }
 
 [dev-dependencies]
 pretty_assertions = "1.4"

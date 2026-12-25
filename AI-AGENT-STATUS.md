@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-mandoc
 - **Description:** roff/man-page formatter — mandoc-style parser rendering man pages to UTF-8 text and HTML
-- **Implementation:** Rust — 10 source file(s), ~1913 LOC + 1 shell script(s), ~76 LOC
-- **Language:** rust · **Maturity:** Scaffold
+- **Implementation:** Rust — 10 source file(s), ~1931 LOC + 1 shell script(s), ~76 LOC
+- **Language:** rust · **Maturity:** Beta
 - **Tests:** `tests/` present · **CI workflows:** 2
 - **Last commit:** chore: onboard scaffold to fleet standard (2026-12-25)
-- **Working tree:** 11 uncommitted change(s)
+- **Working tree:** 16 uncommitted change(s)
 
 ## Connection status
 
@@ -25,11 +25,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 ## What's next
 
-- **Declared maturity:** `Scaffold`
-- **Next milestone:** Hardware and runtime integration
-- **Test evidence:** Compiles and passes AAA unit tests
-- Declared next milestone: Hardware and runtime integration
-- Implement the declared `[contract] provides` surface with real, tested code — no placeholders (see AGENTS.md).
+- **Declared maturity:** `Beta`
+- **Next milestone:** tbl(1) table support and full mdoc(7) inline macro coverage
+- **Test evidence:** 33 tests: lex/expand/parse/render unit tests + man(7)/mdoc(7) e2e fixtures; verified against real /usr/share/man pages (ls.1.gz)
+- Declared next milestone: tbl(1) table support and full mdoc(7) inline macro coverage
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## AI agent rules for future development

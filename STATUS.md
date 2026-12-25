@@ -5,11 +5,21 @@
 ## 1. Current Working Status
 
 - **Description:** roff/man-page formatter — mandoc-style parser rendering man pages to UTF-8 text and HTML
-- **Working State:** **Implementation in progress**
-- **Component Metadata:** Name `SigmaOS-mandoc` · Version `0.1.0` · Tier `1`
-- **Declared Maturity:** `Scaffold` → `Beta` pending verification
+- **Working State:** **Working** — renders real system man pages
+- **Component Metadata:** Name `SigmaOS-mandoc` · Version `0.1.0` · Tier `2`
+- **Declared Maturity:** `Beta`
 - **Primary Language & Build:** `Rust` (`Cargo.toml`)
 
-## 2. What's next
+## 2. Evidence
 
-- Complete roff parser (ast/expand/lex/parse/render pipeline), HTML+text renderers, e2e tests.
+- **Working State**: Working — renders real system man pages
+- **Declared Maturity**: Beta
+- **Test Evidence**: 33 tests green (lex/expand/parse unit tests, text/HTML renderer tests, man(7)/mdoc(7) e2e fixtures); `cargo fmt --check` and `clippy -D warnings` clean; live verification against `/usr/share/man/man1/ls.1.gz`
+- **Next Milestone**: `tbl(1)` table reformatting and deeper mdoc(7) coverage (`.Bl -column`, `.Bd -centered/-ragged`, `.de`/`.am` macro definitions)
+- **CI Workflows**: Not yet — candidate for `cargo test` matrix in `.github/workflows/`
+- **Git State**: Local commit; GitHub repo creation pending (rate limit)
+
+## 3. Architecture
+
+Pipeline: `lex` → `parse` (man+mdoc request subset) → `render::{text,html}`.
+Input auto-detects gzip (`.gz` man pages) via magic bytes.
