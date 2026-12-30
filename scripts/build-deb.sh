@@ -74,7 +74,7 @@ Maintainer: SigmaOS Contributors <sigmaos@users.noreply.github.com>
 Section: utils
 Priority: optional
 Depends: libc6
-Description: SigmaOS-mandoc
+Description: roff/man-page formatter
  SigmaOS-mandoc — roff/man/mdoc man-page renderer.
 CTL
 
