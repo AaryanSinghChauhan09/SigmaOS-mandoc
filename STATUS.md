@@ -23,3 +23,16 @@
 
 Pipeline: `lex` → `parse` (man+mdoc request subset) → `render::{text,html}`.
 Input auto-detects gzip (`.gz` man pages) via magic bytes.
+
+<!-- sigmaos-whats-next:begin -->
+
+## What's next
+
+- **Declared maturity:** `Beta`
+- **Next milestone:** tbl(1) table support and full mdoc(7) inline macro coverage
+- **Test evidence:** 33 tests: lex/expand/parse/render unit tests + man(7)/mdoc(7) e2e fixtures; verified against real /usr/share/man pages (ls.1.gz)
+- Declared next milestone: tbl(1) table support and full mdoc(7) inline macro coverage
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
+<!-- sigmaos-whats-next:end -->
