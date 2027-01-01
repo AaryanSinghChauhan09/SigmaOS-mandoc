@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-mandoc
 - **Description:** roff/man-page formatter — mandoc-style parser rendering man pages to UTF-8 text and HTML
-- **Implementation:** Rust — 10 source file(s), ~1931 LOC + 1 shell script(s), ~76 LOC
+- **Implementation:** Rust — 10 source file(s), ~1931 LOC + 2 shell script(s), ~203 LOC
 - **Language:** rust · **Maturity:** Beta
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** chore: sync Cargo.toml description with manifest (2026-12-25)
+- **Last commit:** skills: add debian-parity/testing/docs trio + AGENTS skill pointers (2027-01-01)
 - **Working tree:** clean
 
 ## Connection status
