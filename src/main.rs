@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! sigmaos-mandoc — render man pages (roff/man/mdoc) to text or HTML.
 
 use std::path::PathBuf;
